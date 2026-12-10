@@ -1,2 +1,2 @@
 # MFRR-DiT
-Official implementation for "Beyond a single frame: multi-frame reflection removal" 
+The code and benchmark will be released upon acceptance.
